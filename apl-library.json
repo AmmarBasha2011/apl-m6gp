@@ -1,20 +1,20 @@
 {
-  "name": "m6gp",
-  "package": "m6gp",
-  "version": "1.0.0",
-  "title": "مكتبة m6gp — مكتبة m6gp للغة APL للغة APL",
-  "description": "مكتبة m6gp للغة APL. كلمات عربية للغة APL تلف حزمة m6gp.",
-  "entry": "m6gp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "m6gp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "m6gp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-m6gp"
+ "name": "m6gp",
+ "package": "m6gp",
+ "version": "1.0.0",
+ "title": "مكتبة m6gp للغة APL",
+ "description": "مكتبة m6gp للغة APL. كلمات عربية للغة APL تلف حزمة m6gp.",
+ "entry": "m6gp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "m6gp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "m6gp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-m6gp"
 }
