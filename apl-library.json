@@ -3,7 +3,7 @@
  "package": "m6gp",
  "version": "1.0.0",
  "title": "مكتبة m6gp للغة APL",
- "description": "مكتبة m6gp للغة APL. كلمات عربية للغة APL تلف حزمة m6gp.",
+ "description": "برمجة جينية متعددة الأهداف بأسماء عربية: عمليات الجمع والعبور.",
  "entry": "m6gp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
