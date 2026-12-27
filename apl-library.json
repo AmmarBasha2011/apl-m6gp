@@ -1,20 +1,23 @@
 {
- "name": "m6gp",
- "package": "m6gp",
- "version": "1.0.0",
- "title": "مكتبة m6gp للغة APL",
- "description": "برمجة جينية متعددة الأهداف بأسماء عربية: عمليات الجمع والعبور.",
- "entry": "m6gp_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "m6gp"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "m6gp"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-m6gp"
+  "name": "m6gp",
+  "package": "m6gp",
+  "version": "1.0.0",
+  "title": "مكتبة m6gp للغة APL",
+  "description": "برمجة جينية متعددة الأهداف بأسماء عربية: عمليات الجمع والعبور. scikit-learn (~8 MB), pandas (~11 MB), matplotlib (~9 MB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "m6gp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "m6gp",
+    "scikit-learn",
+    "pandas",
+    "matplotlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "m6gp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-m6gp"
 }
